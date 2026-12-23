@@ -1,0 +1,72 @@
+{
+  "name": "dsh-easy-group",
+  "version": "0.1.0",
+  "description": "Lightweight, collapsible workspace groups for DeepSeek Harness with linked group/project accents, cascading menus, and zero host changes.",
+  "license": "MIT",
+  "author": "Ginorva",
+  "type": "module",
+  "homepage": "https://github.com/Ginorva/EasyGroup#readme",
+  "bugs": {
+    "url": "https://github.com/Ginorva/EasyGroup/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ginorva/EasyGroup.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "workspace-groups",
+    "sidebar",
+    "productivity",
+    "dark-mode"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node --check client.js && node --check index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-session-status",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "EasyGroup",
+    "description": "Lightweight, collapsible custom workspace groups inside the left sidebar Workspaces section. Create, rename, reorder, and delete groups; move workspaces via drag-and-drop or right-side cascading menus; group accent colors propagate to active project and session highlights, with per-project overrides and one-click reset to follow group; keeps a clean workspace menu including Show in folder (via open-in-app), rename, archive all sessions, and delete; hides unassigned sessions; and searches groups, workspaces, folder paths, session titles, and history. Pure client plugin with zero host changes — disable or remove it to restore the built-in workspace panel immediately. Settings persist in browser localStorage; to avoid slot declaration conflicts with ui-workspace, third-party decorations injected through its five child slots (such as schedule markers) are not rendered.",
+    "detail": "docs/DETAIL.md"
+  }
+}
