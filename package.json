@@ -1,6 +1,6 @@
 {
   "name": "dsh-easy-group",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lightweight, collapsible workspace groups for DeepSeek Harness with linked group/project accents, cascading menus, and zero host changes.",
   "license": "MIT",
   "author": "Ginorva",
@@ -26,7 +26,7 @@
     "access": "public"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.4",
+    "dsh": "^0.3.0-rc.4 || >=0.4.0-alpha.1 <0.5.0-0",
     "node": ">=20"
   },
   "scripts": {
@@ -46,7 +46,9 @@
     "locale/*.json",
     "icon.svg",
     "docs",
+    "screenshots.json",
     "README.md",
+    "README.zh.md",
     "LICENSE"
   ],
   "dsh": {

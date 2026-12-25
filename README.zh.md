@@ -1,12 +1,20 @@
 # EasyGroup (`dsh-easy-group`)
 
+[![npm version](https://img.shields.io/npm/v/dsh-easy-group)](https://www.npmjs.com/package/dsh-easy-group)
+[![Awesome DSH Plugin listed](https://img.shields.io/badge/Awesome%20DSH%20Plugin-listed-6d8cff)](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/blob/main/data/plugins/Ginorva__EasyGroup.yml)
+[![dshfind](https://dshfind.com/api/badge/Ginorva/EasyGroup)](https://dshfind.com/api/card/Ginorva/EasyGroup?lang=zh)
+
 > DeepSeek Harness 轻量级侧栏工作区分组插件：可折叠分组卡片、分组/项目两级配色联动、右向级联菜单与零 Host 侵入。
 
-[English](./README.md) | 中文 | [GitHub](https://github.com/Ginorva/EasyGroup) | [Gitee 镜像](https://gitee.com/ginorva/easy-group)
+[English](./README.md) | 中文 | [GitHub](https://github.com/Ginorva/EasyGroup) | [Gitee 镜像](https://gitee.com/ginorva/easy-group) | [npm](https://www.npmjs.com/package/dsh-easy-group)
 
 ![EasyGroup 效果预览](./docs/preview.svg)
 
-> 上方为无隐私信息的矢量效果示意（`docs/preview.svg`）。如需在 GitHub / Gitee 展示实拍图，可截取左侧栏后保存为 `docs/screenshot.png`（记得遮挡/裁掉私人项目名）并在此替换或追加引用。
+## 界面预览
+
+| 分组/项目配色联动 + 右向级联菜单（深色） | 联合搜索路径/分组/会话（浅色） |
+| :---: | :---: |
+| ![EasyGroup 深色主题预览](./docs/assets/workspace-groups-dark.png) | ![EasyGroup 浅色主题搜索预览](./docs/assets/workspace-groups-light.png) |
 
 ## 功能特性
 
@@ -41,7 +49,7 @@
 
 ## 兼容范围与已知取舍
 
-- 适配 DeepSeek Harness `^0.3.0-rc.4`、Node.js `>=20`。
+- 适配 DeepSeek Harness `^0.3.0-rc.4 || >=0.4.0-alpha.1 <0.5.0-0`、Node.js `>=20`。
 - 为避免与内置 `ui-workspace` 已声明的 5 个子插槽冲突，本插件不重复声明 `sidebar.workspaces.directoryFlow`、`sidebar.workspaces.session.row.action`、`sidebar.session.row.leading`、`sidebar.session.row.trailing`、`sidebar.session.row.hover`，因此通过这些子插槽注入的第三方行内装饰（例如定时任务行首时钟图标）不会显示。
 - 「在文件夹显示」复用宿主已挂载的 `open-in-app` HTTP 路由（`GET open-in-app/apps`、`POST open-in-app/open`）；在 SSH 等无可用文件管理器环境下该菜单项自动置灰。
 - 简化了原版悬停滚屏标题、拖拽离屏预览图等细节；对话区新建工作区选择器、右侧栏与弹窗均保持原版不变。
@@ -56,6 +64,11 @@
 npm run check
 npm test
 ```
+
+## 同作者 DSH 生态插件推荐
+
+- **[InlineAsk (`dsh-inline-ask`)](https://github.com/Ginorva/dsh-inline-ask)** — 每个会话共享一个独立侧边追问抽屉：针对代码块（支持选行范围）或划词内容追问，完全不污染主对话。
+- **[MemLedger (`dsh-memledger`)](https://github.com/Ginorva/memledger)** — AST 代码骨架、符号级变更台账、Git 翻车体检、报错秒召回与契约验证（支持 DSH / Claude Code / Codex / Cursor）。
 
 ## 许可证
 
